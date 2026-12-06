@@ -11,7 +11,7 @@ license = "Apache-2.0"
 requires-python = ">=3.12"
 # Versions checked on PyPI 2026-11-14. Libraries are added phase by phase.
 dependencies = [
-    "httpx>=0.28.1,<0.29",
+    "httpx>=0.28.1,<0.30",
     "stix2==3.0.2",
     "stix2-validator==3.3.2",
     "typer>=0.29,<0.30",
